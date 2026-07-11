@@ -1,0 +1,82 @@
+/* ===========================
+   SteelVision AI
+=========================== */
+
+body{
+    background:#FFFFFF;
+}
+
+/* Título */
+
+h1,h2,h3{
+    color:#0A4D8C;
+    font-weight:bold;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:#0A4D8C;
+
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
+
+/* Botões */
+
+.stButton>button{
+
+    background:#F57C00;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    font-weight:bold;
+
+}
+
+.stButton>button:hover{
+
+    background:#d96d00;
+
+}
+
+/* Cards */
+
+.card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 0 12px rgba(0,0,0,.15);
+
+    margin-bottom:20px;
+
+}
+
+/* Métricas */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.10);
+
+    padding:10px;
+
+}
